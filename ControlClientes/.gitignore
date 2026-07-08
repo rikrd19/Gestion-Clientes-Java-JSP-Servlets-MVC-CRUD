@@ -1,0 +1,86 @@
+# =========================
+# Maven
+# =========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# =========================
+# Build / compiled output
+# =========================
+build/
+dist/
+*.class
+*.war
+*.jar
+*.ear
+
+# =========================
+# NetBeans
+# =========================
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+*.ctxt
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+out/
+
+# =========================
+# Eclipse / VS Code
+# =========================
+.settings/
+.classpath
+.project
+.factorypath
+.vscode/
+
+# =========================
+# Operating system
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs and JVM crash reports
+# =========================
+*.log
+*.log.*
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Local secrets and environment
+# =========================
+.env
+.env.*
+*.local.properties
+application-local.properties
+
+# =========================
+# Database dumps (not schema scripts)
+# =========================
+*.dump
+*.sql.bak
+
+# =========================
+# Cursor local state
+# =========================
+.cursor/
+# Archivos de IDE de terceros
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
